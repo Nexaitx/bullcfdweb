@@ -123,7 +123,7 @@ const handleSubmit = async (e) => {
 
 /**** */
   const handleWhatsAppClick = () => {
-    const phoneNumber = '9646815313';
+    const phoneNumber = '9056734016';
     const messageText = 'Hi Bull CFD! I want trading id.';
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(messageText)}`;
     window.open(url, '_blank');
